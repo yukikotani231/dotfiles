@@ -41,7 +41,6 @@ zinit light jeffreytse/zsh-vi-mode
 
 # Oh-My-Zsh plugins (snippets)
 zinit snippet OMZP::git
-zinit snippet OMZP::asdf
 
 # =============================================================================
 # Powerlevel10k Configuration
