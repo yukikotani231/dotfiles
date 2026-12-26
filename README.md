@@ -36,7 +36,6 @@ cd ~/dotfiles
 | zsh-completions | 追加の補完 |
 | zsh-vi-mode | Viモード |
 | OMZP::git | Gitエイリアス |
-| OMZP::asdf | asdf補完 |
 
 ## Scripts
 
