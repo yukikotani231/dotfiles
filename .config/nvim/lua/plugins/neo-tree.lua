@@ -1,12 +1,15 @@
+-- Customize Neo-tree
+
 ---@type LazySpec
 return {
   "nvim-neo-tree/neo-tree.nvim",
   opts = {
     filesystem = {
       filtered_items = {
-        visible = true, -- フィルタされたアイテムを表示（グレーアウト表示）
-        hide_dotfiles = false, -- 隠しファイル（.で始まるファイル）を常に表示
-        hide_gitignored = false, -- gitignoreされたファイルも表示
+        -- show dotfiles (.env, .github, ...) by default
+        -- NOTE: gitignored files stay hidden (AstroNvim sets hide_gitignored = true);
+        --       toggle them at runtime with `H` in the tree
+        hide_dotfiles = false,
       },
     },
   },

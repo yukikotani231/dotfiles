@@ -10,13 +10,18 @@ local ensure_installed = {
   "stylua",
 
   -- TypeScript/JavaScript
-  "typescript-language-server",
+  -- NOTE: vtsls is provided by astrocommunity.pack.typescript.
+  -- Do NOT add typescript-language-server (ts_ls) here, or both attach and
+  -- go-to-definition returns duplicate results.
   "eslint-lsp",
   "prettierd",
 
   -- Python
   "pyright",
   "ruff",
+
+  -- Ruby
+  "ruby-lsp",
 
   -- General
   "tree-sitter-cli",

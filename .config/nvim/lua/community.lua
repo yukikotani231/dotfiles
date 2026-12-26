@@ -12,6 +12,9 @@ return {
   -- Lua
   { import = "astrocommunity.pack.lua" },
 
+  -- C/C++ (clangd + treesitter)
+  { import = "astrocommunity.pack.cpp" },
+
   -- TypeScript/JavaScript
   { import = "astrocommunity.pack.typescript" },
 
@@ -23,4 +26,10 @@ return {
 
   -- Go (only if go is installed)
   { import = "astrocommunity.pack.go", cond = has "go" },
+
+  -- Markdown rendering
+  { import = "astrocommunity.markdown-and-latex.render-markdown-nvim" },
+
+  -- Git diff & history viewer (complements gitsigns)
+  { import = "astrocommunity.git.diffview-nvim" },
 }
